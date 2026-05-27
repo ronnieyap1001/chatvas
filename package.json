@@ -1,7 +1,7 @@
 {
-  "name": "chat-nodes-canvas",
-  "version": "1.0.0",
-  "description": "Infinite canvas for AI chatbot conversation branching",
+  "name": "chatvas",
+  "version": "2.0.0",
+  "description": "Infinite canvas for managing Claude conversations as visual nodes",
   "author": "Kaleab Ayenew <kalishayish16@gmail.com>",
   "license": "MIT",
   "homepage": "https://github.com/kaleab-ayenew/chatvas",
@@ -31,8 +31,8 @@
     "electron-vite": "^5.0.0"
   },
   "build": {
-    "appId": "com.chatnodescanvas.app",
-    "productName": "Chat Nodes Canvas",
+    "appId": "com.chatvas.app",
+    "productName": "Chatvas",
     "directories": {
       "output": "release"
     },
