@@ -1,27 +1,19 @@
-# Chat Nodes Canvas
+# Chatvas
 
-> Infinite canvas for AI chatbot conversation branching
-
-<p align="center">
-  <a href="https://www.producthunt.com/products/chatvas?embed=true&amp;utm_source=badge-featured&amp;utm_medium=badge&amp;utm_campaign=badge-chatvas" target="_blank" rel="noopener noreferrer"><img alt="Chatvas - An infinite canvas for ChatGPT branches  | Product Hunt" width="250" height="54" src="https://api.producthunt.com/widgets/embed-image/v1/featured.svg?post_id=1077449&amp;theme=light&amp;t=1770972278819"></a>
-</p>
+> Infinite canvas for managing Claude conversations as visual nodes
 
 <p align="center">
-  <video src="https://github.com/Kaleab-Ayenew/demo_vids/raw/main/chatvas_4x.mp4" width="800" controls autoplay muted loop playsinline style="max-width: 100%; border-radius: 12px;"></video>
-</p>
-<p align="center"><sub><a href="https://github.com/Kaleab-Ayenew/demo_vids/blob/main/chatvas_4x.mp4">Watch full video on GitHub</a></sub></p>
-
-<p align="center">
-  <img src="docs/images/hero-screenshot.png" alt="Chat Nodes Canvas" width="800" />
+  <img src="docs/images/hero-screenshot.png" alt="Chatvas" width="800" />
 </p>
 
-**Chat Nodes Canvas** is a free, open-source desktop app that lets you branch, explore, and visualize your ChatGPT conversations on an infinite canvas. When ChatGPT opens a new chat branch, it automatically appears as a connected node — so you can see your entire thought process at a glance.
+**Chatvas** is a free, open-source desktop app that lets you branch, explore, and visualize your Claude conversations on an infinite canvas. Open multiple Claude chats as nodes, connect them visually, and see your entire thought process at a glance.
 
 ## Features
 
 - **Infinite Canvas** — Pan, zoom, and navigate freely. No boundaries.
-- **Auto Branching** — ChatGPT's "branch in new chat" creates a new node automatically, connected to its parent.
-- **Real ChatGPT Inside** — Each node embeds a full ChatGPT session with your own account.
+- **Multiple Conversations** — Open as many Claude chat nodes as you need, side by side.
+- **Auto Branching** — New windows from Claude automatically become connected nodes on the canvas.
+- **Real Claude Inside** — Each node embeds a full Claude session with your own account.
 - **Visual Connections** — Animated edges show relationships between parent and branched conversations.
 - **5 Themes** — Midnight, Nord, Rosé Pine, Solarized Dark, and Light.
 - **Cross Platform** — Runs natively on Windows, macOS, and Linux.
@@ -83,8 +75,8 @@ npm run dist:linux
 ## How It Works
 
 1. The app creates a main Electron window with a React + React Flow canvas.
-2. Each node contains a `<webview>` tag pointing to `chatgpt.com`.
-3. When a webview tries to open a new window (e.g., "Branch in new chat"), the app intercepts it and creates a new node on the canvas instead, connected to the source node with an animated edge.
+2. Each node contains a `<webview>` tag pointing to `claude.ai`.
+3. When a webview tries to open a new window, the app intercepts it and creates a new node on the canvas instead, connected to the source node with an animated edge.
 4. Webview-to-node mapping is maintained so branches always connect to the correct parent.
 
 ## Analytics Setup (App + Website)

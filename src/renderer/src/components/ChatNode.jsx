@@ -128,7 +128,7 @@ function ChatNode({ id, data }) {
         <webview
           ref={webviewRef}
           src={data.url}
-          partition="persist:chatgpt"
+          partition="persist:claude"
           className="chat-webview"
           allowpopups="true"
         />

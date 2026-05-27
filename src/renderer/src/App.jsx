@@ -85,8 +85,8 @@ function App() {
       type: 'chatNode',
       position: { x: 0, y: 0 },
       data: {
-        url: 'https://chatgpt.com',
-        label: 'ChatGPT',
+        url: 'https://claude.ai',
+        label: 'Claude',
         registerWebview,
         unregisterWebview,
         onBranch: (url, sourceNodeId) => handleBranchRef.current?.(url, sourceNodeId),
@@ -185,7 +185,7 @@ function App() {
     }
   }, [handleBranch])
 
-  // --- Add a fresh root ChatGPT node ---
+  // --- Add a fresh root Claude node ---
   const handleAddRootNode = useCallback(() => {
     const newId = getNextNodeId()
     setNodes((nds) => [
@@ -198,7 +198,7 @@ function App() {
           y: Math.random() * 600 - 300
         },
         data: {
-          url: 'https://chatgpt.com',
+          url: 'https://claude.ai',
           label: 'New Chat',
           registerWebview,
           unregisterWebview,
@@ -211,7 +211,7 @@ function App() {
     trackEvent('node_created', {
       node_id: newId,
       source_node_id: null,
-      source_url: 'https://chatgpt.com'
+      source_url: 'https://claude.ai'
     })
   }, [registerWebview, unregisterWebview, onBranchStable, onCloseStable, setNodes])
 
